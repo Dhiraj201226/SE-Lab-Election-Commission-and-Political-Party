@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-50: #eff6ff;
+  --color-navy-100: #dbeafe;
+  --color-navy-500: #3b82f6;
+  --color-navy-800: #1e40af;
+  --color-navy-900: #0f172a;
+  
+  --color-accent-donor: #10b981;
+  --color-accent-party: #8b5cf6;
+  --color-accent-ec: #f59e0b;
+  --color-accent-public: #3b82f6;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
